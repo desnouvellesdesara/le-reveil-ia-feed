@@ -252,6 +252,18 @@ AI Generated</description>
       <itunes:author>Arthur et Camille</itunes:author>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>S1-E21 - Les lunettes Meta interdites, Grok change de cerveau</title>
+      <description>Arthur et Camille ouvrent le matin de Noël, le vendredi 25 décembre, avec un crochet direct sur la nouvelle du jour : un tribunal d'Amsterdam interdit la vente des lunettes caméra de Meta aux Pays-Bas et encadre l'usage de leurs enregistrements pour entraîner l'IA, au nom des gens filmés sans le savoir. Elon Musk change ensuite de plan la veille de Noël et promet une bêta de Grok 4.8 peu après les Fêtes, sur un modèle en boucle qui relit son propre travail. Pendant ce temps, des modèles locaux comme Puli 1.5 rapetissent assez pour vivre sur un ordinateur de maison, Google remet les quotas Gemini à zéro pour les Fêtes tout en fermant son agent Jules le 31 décembre, et en rafale Tencent ouvre les poids de Hy4.1 Flash, Perplexity distribue des crédits, DeepSeek songe à facturer l'usage, New York durcit sa loi sur les centres de données et Washington laisse passer le contrôle des exportations de puces.
+
+AI Generated</description>
+      <enclosure url="https://muse.ai/podcasts/media/742242408970339/d69fcc67-1d1e-4e30-9a74-6879ee7d6e35/ep-7364d399-959b-4a16-8abe-395edda43d92.mp3" length="6133220" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-7364d399-959b-4a16-8abe-395edda43d92</guid>
+      <pubDate>Fri, 25 Dec 2026 11:58:42 +0000</pubDate>
+      <itunes:duration>382</itunes:duration>
+      <itunes:author>Arthur et Camille</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <link>https://desnouvellesdesara.github.io/le-reveil-ia-feed/</link>
     <itunes:author>Arthur et Camille</itunes:author>
     <itunes:summary>Le Réveil IA, avec Arthur et Camille, votre rendez-vous quotidien pour une dose chaleureuse de nouvelles sur l'intelligence artificielle.</itunes:summary>
