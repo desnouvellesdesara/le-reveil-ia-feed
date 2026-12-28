@@ -288,6 +288,18 @@ AI Generated</description>
       <itunes:author>Arthur et Camille</itunes:author>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>S1-E24 - Gemini refuse de casser les codes, OpenAI vise un prix du millénaire</title>
+      <description>Arthur et Camille racontent comment Google DeepMind déploie des garde-fous sur Gemini Carbon et Neon pour refuser d'aider à briser le chiffrement qui protège nos transactions, rejoignant Anthropic et OpenAI. Ils examinent ensuite la revendication spectaculaire d'OpenAI, qui dit avoir prouvé la conjecture de Birch et Swinnerton-Dyer, un problème du prix du millénaire, en deux mille quatre cent soixante-dix-huit pages encore à vérifier. Au programme aussi, Grok 4.8 qui se vante avant sa sortie, un module caché de Claude Desktop qu'Anthropic vient d'éteindre, et en rafale le projet de loi chinois sur l'IA et la retraite de ChatGPT Classic.
+
+AI Generated</description>
+      <enclosure url="https://muse.ai/podcasts/media/742242408970339/d69fcc67-1d1e-4e30-9a74-6879ee7d6e35/ep-4a18bf7e-9d0c-4b30-af1c-1445629622e2.mp3" length="7097828" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-4a18bf7e-9d0c-4b30-af1c-1445629622e2</guid>
+      <pubDate>Mon, 28 Dec 2026 11:57:41 +0000</pubDate>
+      <itunes:duration>442</itunes:duration>
+      <itunes:author>Arthur et Camille</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <link>https://desnouvellesdesara.github.io/le-reveil-ia-feed/</link>
     <itunes:author>Arthur et Camille</itunes:author>
     <itunes:summary>Le Réveil IA, avec Arthur et Camille, votre rendez-vous quotidien pour une dose chaleureuse de nouvelles sur l'intelligence artificielle.</itunes:summary>
