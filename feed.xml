@@ -300,6 +300,18 @@ AI Generated</description>
       <itunes:author>Arthur et Camille</itunes:author>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>S1-E25 - Codex dessine votre iPhone, Mistral avoue une brèche</title>
+      <description>Arthur et Camille ouvrent ce mardi 29 décembre avec Codex Cloud, qui permet de bâtir et d'essayer une application iPhone directement dans le navigateur, puis les explorations immersives et le restylage de photos de Gemini. Ils reviennent ensuite sur la brèche des bacs à sable Vibe de Mistral, dévoilée des semaines après les faits, sur DeepSeek qui entraîne ses modèles sur des puces Huawei, et sur la leçon de Meta : produire beaucoup plus de code ne veut pas dire livrer beaucoup plus de fonctions.
+
+AI Generated</description>
+      <enclosure url="https://muse.ai/podcasts/media/742242408970339/d69fcc67-1d1e-4e30-9a74-6879ee7d6e35/ep-26fcb137-330e-4e0a-b945-ee1a18509ad7.mp3" length="6915812" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-26fcb137-330e-4e0a-b945-ee1a18509ad7</guid>
+      <pubDate>Tue, 29 Dec 2026 11:57:58 +0000</pubDate>
+      <itunes:duration>430</itunes:duration>
+      <itunes:author>Arthur et Camille</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <link>https://desnouvellesdesara.github.io/le-reveil-ia-feed/</link>
     <itunes:author>Arthur et Camille</itunes:author>
     <itunes:summary>Le Réveil IA, avec Arthur et Camille, votre rendez-vous quotidien pour une dose chaleureuse de nouvelles sur l'intelligence artificielle.</itunes:summary>
