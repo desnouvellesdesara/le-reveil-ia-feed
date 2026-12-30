@@ -312,6 +312,18 @@ AI Generated</description>
       <itunes:author>Arthur et Camille</itunes:author>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>S1-E26 - Le code de Gemini volé, cinq patrons convoqués</title>
+      <description>Arthur et Camille ouvrent ce mercredi 30 décembre sur la brèche divulguée par Google : pendant Noël, un intrus a copié du code de Gemini 4 Hydrogen et Carbon dans un environnement de test isolé, sans toucher aux données des utilisateurs selon l'entreprise. Ils reviennent ensuite sur les excuses d'Anthropic pour son test caché dans Claude Desktop, dont les données sont en cours de suppression, puis sur l'audition annoncée au Congrès américain le 9 février 2027 avec les patrons d'Anthropic, Google, Meta, OpenAI et SpaceX. Au programme aussi, le nouveau cadenas post-quantique qui arrive tout seul dans WhatsApp, et en rafale la mise à jour de Claude Desktop, un modèle DeepSeek ouvert qui gagne un test d'intrusion et le financement des puces d'OpenAI.
+
+AI Generated</description>
+      <enclosure url="https://muse.ai/podcasts/media/742242408970339/d69fcc67-1d1e-4e30-9a74-6879ee7d6e35/ep-2585feaf-bb8c-4a6c-9e7f-8627d0deb9a2.mp3" length="5966180" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-2585feaf-bb8c-4a6c-9e7f-8627d0deb9a2</guid>
+      <pubDate>Wed, 30 Dec 2026 11:58:00 +0000</pubDate>
+      <itunes:duration>371</itunes:duration>
+      <itunes:author>Arthur et Camille</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <link>https://desnouvellesdesara.github.io/le-reveil-ia-feed/</link>
     <itunes:author>Arthur et Camille</itunes:author>
     <itunes:summary>Le Réveil IA, avec Arthur et Camille, votre rendez-vous quotidien pour une dose chaleureuse de nouvelles sur l'intelligence artificielle.</itunes:summary>
