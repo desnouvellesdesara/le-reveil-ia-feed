@@ -324,6 +324,18 @@ AI Generated</description>
       <itunes:author>Arthur et Camille</itunes:author>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>S1-E27 - Grok apprend de Claude, la Corée raccroche</title>
+      <description>Dernier matin de l'année avec Arthur et Camille : le New York Times raconte comment Grok aurait été entraîné en secret sur les réponses de Claude, Anthropic déjoue des tentatives d'intrusion pendant que Google perdait du code, le patron de l'IA chez Meta s'excuse pour des propos fuités, Microsoft livre ses quinze prédictions pour 2027, OpenAI songe à la publicité et à sa propre usine de puces, Alibaba lance Qwen-Image 3.5 et Qwen-Audio 4, et la Corée du Sud permet à ses employés de raccrocher au nez des agents d'IA qui soupirent.
+
+AI Generated</description>
+      <enclosure url="https://muse.ai/podcasts/media/742242408970339/d69fcc67-1d1e-4e30-9a74-6879ee7d6e35/ep-95f88140-5d6a-47dd-b32e-05f68b11b16c.mp3" length="6119780" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-95f88140-5d6a-47dd-b32e-05f68b11b16c</guid>
+      <pubDate>Thu, 31 Dec 2026 11:59:25 +0000</pubDate>
+      <itunes:duration>381</itunes:duration>
+      <itunes:author>Arthur et Camille</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <link>https://desnouvellesdesara.github.io/le-reveil-ia-feed/</link>
     <itunes:author>Arthur et Camille</itunes:author>
     <itunes:summary>Le Réveil IA, avec Arthur et Camille, votre rendez-vous quotidien pour une dose chaleureuse de nouvelles sur l'intelligence artificielle.</itunes:summary>
